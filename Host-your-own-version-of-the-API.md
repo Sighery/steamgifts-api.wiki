@@ -90,6 +90,7 @@ CREATE TABLE IF NOT EXISTS `IGiveaways` (
   `points` int(10) unsigned DEFAULT NULL,
   `gametitles_id` int(10) unsigned DEFAULT NULL,
   `not_steam_game` varchar(200) CHARACTER SET utf8 DEFAULT NULL,
+  `created_time` int(10) unsigned DEFAULT NULL,
   `starting_time` int(10) unsigned DEFAULT NULL,
   `ending_time` int(10) unsigned DEFAULT NULL,
   `comments` int(10) unsigned DEFAULT NULL,
